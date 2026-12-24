@@ -1,7 +1,7 @@
 {
   "name": "dsh-circuit-doctor",
   "version": "0.1.0",
-  "description": "Zero-token resilience auditor for circuit breakers, bulkheads & load shedding: flags unbounded retry loops on 5xx responses, missing open-circuit short-circuiting on remote calls, unthrottled fan-out missing concurrency bulkheads, error paths lacking degraded fallbacks, and stampeding half-open probes, plus a zero-dep state-machine Circuit Breaker generator.",
+  "description": "Zero-token resilience auditor for circuit breakers, bulkheads & load shedding: flags unbounded 5xx retry loops, missing open-circuit short-circuiting, unthrottled fan-out without concurrency bulkheads, missing degraded fallbacks, and stampeding half-open probes, plus a Circuit Breaker generator.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
